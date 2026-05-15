@@ -1,0 +1,29 @@
+# === SECRETS — NEVER COMMIT ===
+wallet.txt
+.env
+*.key
+*.pem
+
+# === Foundry build artifacts ===
+cache/
+out/
+broadcast/
+forge-cache/
+
+# === Foundry libs (managed via `forge install`, NOT committed) ===
+lib/
+
+# === Node ===
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# === Logs ===
+*.log
+logs/
